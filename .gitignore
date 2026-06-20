@@ -1,0 +1,22 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Data (audio files can be large — exclude from Git)
+data/library/
+data/generations/
+data/embeddings/
+data/*.json
+
+# Editor
+.DS_Store
+.vscode/
+*.swp
+
+# Models (downloaded automatically, don't upload)
+*.bin
+*.pt
+*.ckpt
